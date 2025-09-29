@@ -1,0 +1,2 @@
+MONGODBATLAS_URI=mongodb+srv://MERN-stack:MERN-stack@cluster0.wqoovde.mongodb.net/MERN-july?retryWrites=true&w=majority&appName=Cluster0
+MONGODB_URI=mongodb://localhost:27017/MERN-july
